@@ -1,8 +1,9 @@
 ## 📌설명
 checkIsLoggedIn 미들웨어를 통해 유저가 로그인 했는지를 먼저 검사해줍니다.
 이후 login.tsx 에서 axios 를 이용해 백엔드에 로그인 정보를 POST 방식으로 요청한후
-user.manager.ts 를 통해 DB의 비밀번호와 아이디가 일치한다면 로그인 정보를 반환하고
-useNavigate 훅을 이용해 메인 페이지로 이동합니다.
+user.manager.ts 를 통해 DB의 비밀번호와 아이디가 일치한다면 DB에 저장된 ID번호를 jwt 토큰에 담아 반환하고
+useNavigate 훅을 이용해 메인 페이지로 이동합니다. jwt 토큰은 5시간 동안 유지되고 유저는 토큰이 만료되면
+유저는 자동으로 로그아웃 됩니다.
 
 #### 💻Code
 
