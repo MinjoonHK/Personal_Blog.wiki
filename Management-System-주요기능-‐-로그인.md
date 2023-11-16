@@ -223,7 +223,6 @@ export default Login;
 ```
 </details>
 <details>
-<details>
 <summary>user.manager.ts</summary>
 
 ```
