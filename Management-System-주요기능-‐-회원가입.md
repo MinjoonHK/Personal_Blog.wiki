@@ -235,6 +235,7 @@ export default SignUp;
 </details>
 <details>
 <summary>user.manager.ts</summary>
+
 ```
 import { randomBytes, timingSafeEqual, scryptSync } from "crypto";
 import { User } from "../models/usermodel";
