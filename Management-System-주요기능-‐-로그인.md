@@ -1,7 +1,8 @@
 ## 📌설명
 checkIsLoggedIn 미들웨어를 통해 유저가 로그인 했는지를 먼저 검사해줍니다.
 이후 login.tsx 에서 axios 를 이용해 백엔드에 로그인 정보를 POST 방식으로 요청한후
-DB의 비밀번호와 아이디가 일치한다면 useNavigate 훅을 이용해 메인 페이지로 이동합니다.
+user.manager.ts 를 통해 DB의 비밀번호와 아이디가 일치한다면 로그인 정보를 반환하고
+useNavigate 훅을 이용해 메인 페이지로 이동합니다.
 
 #### 💻Code
 
