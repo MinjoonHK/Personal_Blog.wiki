@@ -1,2 +1,1 @@
-Welcome to the Personal_Blog wiki!
-### HI
+안녕하세요 위키페이지 입니다
