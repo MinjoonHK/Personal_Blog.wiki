@@ -7,13 +7,13 @@ server.ts 에서는 클라이언트의 요청종류 (메일,Auth,dashboard) 의 
 <details>
 <summary>로그인 전</summary>
 
-![댓글](https://github.com/MinjoonHK/Management_system/assets/108560916/b4949dd9-29b9-4ae3-8a01-a4d7cb6be94b)
+![댓글2](https://github.com/MinjoonHK/Management_system/assets/108560916/410ff5e6-0b2c-4bb9-993c-e65bca80c226)
 </details>
 
 <details>
 <summary>로그인 후</summary>
 
-![댓글2](https://github.com/MinjoonHK/Management_system/assets/108560916/410ff5e6-0b2c-4bb9-993c-e65bca80c226)
+![댓글](https://github.com/MinjoonHK/Management_system/assets/108560916/b4949dd9-29b9-4ae3-8a01-a4d7cb6be94b)
 </details>
 
 #### 💻Code
