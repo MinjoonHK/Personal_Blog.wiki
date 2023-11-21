@@ -1,7 +1,11 @@
 ## 📌설명
-index.ts 파일에 axios의 interceptor 를 이용하여 axios 요청시 localhost://5000 을 매번 적는 수고를 덜어내었습니다.<br/>
-TypeScript 의 사용을 위해 tsconfig.json을 정의해 주었습니다.<br/>
-server.ts 에서는 클라이언트의 요청종류 (메일,Auth,dashboard) 의 따라 Router 를 통해 그에 해당하는 manager (controller) 로 연결합니다. 이후 클라이언트에서 요청된 동작을 수행하여 요청한 값을 반환합니다.
+댓글기능은 블로그의 상세페이지에 들어갔을때 만약 유저가 로그인 되어있다면 <br/>
+댓글을 작성할수 있고 그렇지 않다면 열람만 가능하도록 구현하였습니다.<br/>
+댓글은 comments.html 파일에 작성하였고 if 구문을 통하여 유저의 로그인 여부를 확인하였습니다. <br/>
+댓글 작성기능은 views.py 의 new_comment 에 정의하였습니다. </br>
+만약 해당 포스트에 댓글이 존재한다면 models.py 의 정의된 comment 클래스를 통해 해당 포스트에 있는 <br/>
+댓글을 모두 화면에 출력합니다. <br/>
+
 
 #### 🎨이미지
 <details>
