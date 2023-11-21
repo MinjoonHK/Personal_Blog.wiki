@@ -1,6 +1,48 @@
 ## 📌설명
-index.ts 파일에 axios의 interceptor 를 이용하여 axios 요청시 localhost://5000 을 매번 적는 수고를 덜어내었습니다.<br/>
-TypeScript 의 사용을 위해 tsconfig.json을 정의해 주었습니다.<br/>
-server.ts 에서는 클라이언트의 요청종류 (메일,Auth,dashboard) 의 따라 Router 를 통해 그에 해당하는 manager (controller) 로 연결합니다. 이후 클라이언트에서 요청된 동작을 수행하여 요청한 값을 반환합니다.
+Django 에서 기본적으로 제공하는 기능중 하나인 어드민 페이지를 사용하였습니다. <br/>
 
-#### 💻Code
+### 🎨이미지
+<details>
+<summary>최종 어드민 페이지</summary>
+
+![Admin_Page](https://github.com/MinjoonHK/Management_system/assets/108560916/befe3bad-9a59-49e6-ac9f-074bb3155145)
+</details>
+
+
+### 👤슈퍼유저 생성
+#### 1. 장고 터미널에 아래와 같은 명령어를 입력합니다.
+
+```
+python manage.py createsuperuser UserName
+```
+
+#### 2. 만약 비밀번호를 잊어버렸다면 아래와 같은 명령어를 입력합니다.
+
+```
+python manage.py changepassword UserName
+```
+
+
+### 💻Code
+<details>
+<summary>settings.py</summary>
+
+```
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.sites',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'blog',
+    'single_pages',
+    'allauth',
+    'allauth.account',
+    'allauth.socialaccount',
+    'allauth.socialaccount.providers.google',
+    'crispy_forms',
+]
+```
+</details>
