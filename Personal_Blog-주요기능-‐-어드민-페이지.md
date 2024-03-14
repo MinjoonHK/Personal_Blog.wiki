@@ -34,7 +34,7 @@ python manage.py changepassword UserName
 <details>
 <summary>settings.py</summary>
 
-```
+```python
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
