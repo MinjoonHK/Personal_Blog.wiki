@@ -29,7 +29,7 @@
 <details>
 <summary>commentBox.html</summary>
 
-```
+```html
 <div class="comment-area">
                 <!-- Comments Form -->
                 <div class="card my-4">
@@ -71,7 +71,7 @@
 <details>
 <summary>views.py</summary>
 
-```
+```python
 def new_comment(request, pk):
     if request.user.is_authenticated:
         post = get_object_or_404(Post, pk=pk)
@@ -94,7 +94,7 @@ def new_comment(request, pk):
 <details>
 <summary>models.py</summary>
 
-```
+```python
 class comment(models.Model):
     post = models.ForeignKey(Post, on_delete=models.CASCADE)
     author = models.ForeignKey(User, null=True, on_delete=models.CASCADE)
