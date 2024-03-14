@@ -15,7 +15,7 @@
 <details>
 <summary>views.py</summary>
 
-```
+```python
 class PostSearch(PostList):
     paginated_by = None
 
@@ -37,7 +37,7 @@ class PostSearch(PostList):
 <details>
 <summary>searchWidget.html</summary>
 
-```
+```html
  <div class="col-lg-4">
                     <!-- Search widget-->
                     <div class="card mb-4">
