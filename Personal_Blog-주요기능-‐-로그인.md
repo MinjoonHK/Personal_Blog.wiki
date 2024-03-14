@@ -28,7 +28,7 @@
 <details>
 <summary>loginModal.html</summary>
 
-```
+```html
 <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="logInModalLabel" aria-hidden="true">
   <div class="modal-dialog">
     <div class="modal-content">
@@ -60,7 +60,7 @@
 <details>
 <summary>settings.py</summary>
 
-```
+```python
 LOGIN_REDIRECT_URL = '/blog'
 INSTALLED_APPS = [
     'django.contrib.admin',
